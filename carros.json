@@ -1,0 +1,260 @@
+[
+  {
+    "id": 1,
+    "titulo": "AUDI R8 2023",
+    "marca": "Audi",
+    "subtitulo": "MOTOR V10 ASPIRADO 5.2 LITROS",
+    "cores": [
+    { "nome": "Branco Íbis", "hex": " #ECEEEE", "preco": 0, "imagem": "/imagens/audir8-branco.jpg" },
+    { "nome": "Amarelo Vegas", "hex": "#F2C300", "preco": 35000, "imagem": "/imagens/audir8-amarelo.jpg" },
+    { "nome": "Azul Arara Efeito Cristal", "hex": "#0077C8", "preco": 42000, "imagem": "/imagens/audir8-azul.jpg" }
+  ],
+    "categoria": "DISPONÍVEL",
+    "preco": "R$ 1.900.000",
+    "precoNumerico": 1900000,
+    "imagem": "/imagens/audir8-branco.jpg",
+    "descricao": "Audi R8 GT: potência, precisão e emoção levadas ao limite.",
+    "especificacoes": {
+      "potencia": "620 cv / 57.6 kgfm",
+      "zeroACem": "3.4s",
+      "velocidadeMaxima": "320 Km/h",
+      "cambio": "S tronic 7 marchas"
+    }
+  },
+  {
+    "id": 2,
+    "titulo": "PORSCHE 911 TURBO S 2024",
+    "marca": "Porsche",
+    "subtitulo": "MOTOR BOXER 6-CILINDROS 3.6 LITROS",
+    "cores": [
+    { "nome": "Cinza Ardósia Neo", "hex": " #636E73", "preco": 0, "imagem": "/imagens/porsche911-cinza.jpg" },
+    { "nome": "Verde Aventurine Metálico", "hex": "#48634B", "preco": 35000, "imagem": "/imagens/porsche911-verde.jpg" },
+    { "nome": "Azul Gentian Metálico", "hex": "#132B66", "preco": 42000, "imagem": "/imagens/porsche911-azul.jpg" }
+  ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 2.100.000",
+    "precoNumerico": 2100000,
+    "imagem": "/imagens/porsche911-cinza.jpg",
+    "descricao": "Porsche 911 Turbo S: desempenho de tirar o fôlego, confiança incomparável e o sonho de um Porsche 911 levado ao limite.",
+    "especificacoes": {
+      "potencia": "711 cv / 81.5 kgfm",
+      "zeroACem": "2.5s",
+      "velocidadeMaxima": "322 Km/h",
+      "cambio": "PDK 8 marchas"
+    }
+  },
+  {
+    "id": 3,
+    "titulo": "LAMBORGHINI REVUELTO SV 2024",
+    "marca": "Lamborghini",
+    "subtitulo": "MOTOR 6.5 LITROS V12 ASPIRADO + 3 MOTORES ELÉTRICOS",
+    "cores": [
+    { "nome": "Arancio Apodis", "hex": "#E86800", "preco": 0, "imagem": "/imagens/revuelo-laranja.jpg" },
+    { "nome": "Viola Nebula", "hex": "#5D3B8C", "preco": 35000, "imagem": "/imagens/revuelo-roxo.jpg" },
+    { "nome": "Verde Scandal", "hex": "#C8D615", "preco": 42000, "imagem": "/imagens/revuelo-amarelo.jpg" }
+  ],
+    "categoria": "LANÇAMENTO",
+    "preco": "R$ 8.400.000",
+    "precoNumerico": 8400000,
+    "imagem": "/imagens/revuelo-laranja.jpg",
+    "descricao": "Lamborghini Revuelto SV: potência, exclusividade e emoção em sua forma mais extrema.",
+    "especificacoes": {
+      "potencia": "1015 cv / 73.9 kgfm",
+      "zeroACem": "2.4s",
+      "velocidadeMaxima": "350 Km/h",
+      "cambio": "Dupla embreagem 8 marchas"
+    }
+  },
+  {
+    "id": 4,
+    "titulo": "ASTON MARTIN VANTAGE",
+    "marca": "Aston Martin",
+    "subtitulo": "MOTOR V8 4.0 BITURBO",
+    "cores": [
+      { "nome": "Aston Martin Racing Green", "hex": "#1F4A38", "preco": 0, "imagem": "/imagens/astrovantage-verde.jpg" },
+      { "nome": "Storm Purple", "hex": "#3B243E", "preco": 0, "imagem": "/imagens/astrovantage-roxo.jpg" },
+      { "nome": "Magneto Bronze", "hex": "#6E4B35", "preco": 0, "imagem": "/imagens/astrovantage-marrom.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 2.350.000",
+    "precoNumerico": 2350000,
+    "imagem": "/imagens/astrovantage-verde.jpg",
+    "descricao": "Esportivo britânico de motor central-dianteiro com foco em precisão dinâmica e visual agressivo.",
+    "especificacoes": {
+      "potencia": "665 cv",
+      "zeroACem": "3.5s",
+      "velocidadeMaxima": "325 Km/h",
+      "cambio": "Automática 8 marchas"
+    }
+  },
+  {
+    "id": 5,
+    "titulo": "FORD MUSTANG SHELBY GT500",
+    "marca": "Ford",
+    "subtitulo": "MOTOR V8 5.2 SUPERCHARGED",
+    "cores": [
+      { "nome": "Atlas Blue", "hex": "#1E5A8A", "preco": 0, "imagem": "/imagens/mustang500-azul.jpg" },
+      { "nome": "Shadow Black", "hex": "#141414", "preco": 0, "imagem": "/imagens/mustang500-preto.jpg" },
+      { "nome": "Cyber Orange Metallic", "hex": "#C86A1E", "preco": 0, "imagem": "/imagens/mustang500-laranja.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 1.150.000",
+    "precoNumerico": 1150000,
+    "imagem": "/imagens/mustang500-azul.jpg",
+    "descricao": "Muscle car de alta performance desenvolvido pela Ford Performance com câmbio de dupla embreagem e foco em pista.",
+    "especificacoes": {
+      "potencia": "771 cv (760 hp)",
+      "zeroACem": "3.3s",
+      "velocidadeMaxima": "290 Km/h",
+      "cambio": "Dupla embreagem 7 marchas"
+    }
+  },
+  {
+    "id": 6,
+    "titulo": "KOENIGSEGG AGERA R",
+    "marca": "Koenigsegg",
+    "subtitulo": "MOTOR V8 5.0 BITURBO",
+    "cores": [
+      { "nome": "Roxo com detalhes dourados", "hex": "#4B2354", "preco": 0, "imagem": "/imagens/koenisseg-roxo.jpg" },
+      { "nome": "Vermelho com detalhes em carbono", "hex": "#9E1B1E", "preco": 0, "imagem": "/imagens/koenisseg-vermelho.jpg" },
+      { "nome": "Carbono azulado", "hex": "#1B2A4A", "preco": 0, "imagem": "/imagens/koeninsseg-azul.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 14.500.000",
+    "precoNumerico": 14500000,
+    "imagem": "/imagens/koenisseg-roxo.jpg",
+    "descricao": "Hipercarro sueco com chassi monocoque em fibra de carbono e aerodinâmica ativa.",
+    "especificacoes": {
+      "potencia": "1.156 cv (1.140 hp)",
+      "zeroACem": "2.8s",
+      "velocidadeMaxima": "420 Km/h",
+      "cambio": "Dupla embreagem 7 marchas"
+    }
+  },
+  {
+    "id": 7,
+    "titulo": "FERRARI 812 GTS",
+    "marca": "Ferrari",
+    "subtitulo": "MOTOR V12 6.5 ASPIRADO",
+    "cores": [
+      { "nome": "Rosso Fiorano", "hex": "#9E1316", "preco": 0, "imagem": "/imagens/ferrari812-vermelho.jpg" },
+      { "nome": "Blu Tour de France", "hex": "#183D8F", "preco": 0, "imagem": "/imagens/ferrari812-azul.jpg" },
+      { "nome": "Bianco Avus", "hex": "#E4E5E7", "preco": 0, "imagem": "/imagens/ferrari812-branco.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 4.800.000",
+    "precoNumerico": 4800000,
+    "imagem": "/imagens/ferrari812-vermelho.jpg",
+    "descricao": "Grand tourer conversível com motor V12 aspirado dianteiro de alta rotação e teto rígido retrátil.",
+    "especificacoes": {
+      "potencia": "800 cv",
+      "zeroACem": "2.9s",
+      "velocidadeMaxima": "340 Km/h",
+      "cambio": "Dupla embreagem 7 marchas"
+    }
+  },
+  {
+    "id": 8,
+    "titulo": "MERCEDES-AMG ONE",
+    "marca": "Mercedes-AMG",
+    "subtitulo": "SISTEMA HÍBRIDO V6 1.6 TURBO + 4 MOTORES ELÉTRICOS",
+    "cores": [
+      { "nome": "Petronas", "hex": "#B4BAC2", "preco": 0, "imagem": "/imagens/mercedes.jpg" }
+    ],
+    "categoria": "EXCLUSIVO",
+    "preco": "R$ 18.000.000",
+    "precoNumerico": 18000000,
+    "imagem": "/imagens/mercedes.jpg",
+    "descricao": "Hipercarro híbrido com tecnologia derivada da Fórmula 1, aerodinâmica ativa e tração integral AMG Performance 4MATIC+.",
+    "especificacoes": {
+      "potencia": "1.063 cv (782 kW)",
+      "zeroACem": "2.9s",
+      "velocidadeMaxima": "352 Km/h",
+      "cambio": "Automatizada 7 marchas"
+    }
+  },
+  {
+    "id": 9,
+    "titulo": "MCLAREN SENNA",
+    "marca": "McLaren",
+    "subtitulo": "MOTOR V8 4.0 BITURBO",
+    "cores": [
+      { "nome": "Verde e Amarelo (Ayrton Senna / MSO)", "hex": "#1E7B34", "preco": 0, "imagem": "/imagens/senna-senna.jpg" },
+      { "nome": "British Racing Green", "hex": "#004225", "preco": 0, "imagem": "/imagens/senna-verdejpg.jpg" },
+      { "nome": "Kyanos Blue", "hex": " #144E6E", "preco": 0, "imagem": "/imagens/senna-azul.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 8.500.000",
+    "precoNumerico": 8500000,
+    "imagem": "/imagens/senna-senna.jpg",
+    "descricao": "Hipercarro focado em pista e aerodinâmica extrema sobre estrutura MonoCage III em fibra de carbono.",
+    "especificacoes": {
+      "potencia": "800 cv (789 hp)",
+      "zeroACem": "2.8s",
+      "velocidadeMaxima": "335 Km/h",
+      "cambio": "Dupla embreagem 7 marchas"
+    }
+  },
+  {
+    "id": 10,
+    "titulo": "BUGATTI CHIRON",
+    "marca": "Bugatti",
+    "subtitulo": "MOTOR W16 8.0 QUAD-TURBO",
+    "cores": [
+      { "nome": "Vermelho Super Sport", "hex": "#C4161C", "preco": 0, "imagem": "/imagens/chiron-vermelho.jpg" },
+      { "nome": "Branco Sólido", "hex": "#F2F4F7", "preco": 0, "imagem": "/imagens/chiron.jpg" },
+      { "nome": "Azul Metálico Sólido", "hex": "#124E96", "preco": 0, "imagem": "/imagens/chiron-azul.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 22.000.000",
+    "precoNumerico": 22000000,
+    "imagem": "/imagens/chiron-azul.jpg",
+    "descricao": "Hipercarro com propulsor W16 quad-turbo de 8.0 litros, estrutura em fibra de carbono e tração integral.",
+    "especificacoes": {
+      "potencia": "1.500 cv (1.479 hp)",
+      "zeroACem": "2.5s",
+      "velocidadeMaxima": "420 Km/h",
+      "cambio": "Dupla embreagem 7 marchas"
+    }
+  },
+  {
+    "id": 11,
+    "titulo": "CORVETTE ZR1",
+    "marca": "Chevrolet",
+    "subtitulo": "MOTOR V8 5.5 BITURBO",
+    "cores": [
+      { "nome": "Prata Metálico", "hex": "#B4BAC2", "preco": 0, "imagem": "/imagens/corvette.jpg" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 2.150.000",
+    "precoNumerico": 2150000,
+    "imagem": "/imagens/corvette.jpg",
+    "descricao": "Esportivo norte-americano de motor central com V8 biturbo de virabrequim plano e câmbio de dupla embreagem.",
+    "especificacoes": {
+      "potencia": "1.079 cv (1.064 hp)",
+      "zeroACem": "2.7s",
+      "velocidadeMaxima": "375 Km/h",
+      "cambio": "Dupla embreagem 8 marchas"
+    }
+  },
+  {
+    "id": 12,
+    "titulo": "RIMAC NEVERA",
+    "marca": "Rimac",
+    "subtitulo": "QUATRO MOTORES ELÉTRICOS (QUAD-MOTOR)",
+    "cores": [
+      { "nome": "Cobre Metálico Acetinado (Satin Copper)", "hex": "#C8755F", "preco": 0, "imagem": "/imagens/rimac-nevera.png" }
+    ],
+    "categoria": "EM ESTOQUE",
+    "preco": "R$ 15.800.000",
+    "precoNumerico": 15800000,
+    "imagem": "/imagens/rimac-nevera.png",
+    "descricao": "Hipercarro elétrico com quatro motores independentes e vetorização de torque em cada roda.",
+    "especificacoes": {
+      "potencia": "1.914 cv (1.888 hp)",
+      "zeroACem": "1.81s",
+      "velocidadeMaxima": "412 Km/h",
+      "cambio": "Transmissão dedicada por eixo"
+    }
+  }
+]
